@@ -6,7 +6,7 @@ class Solution {
         for(int num : nums){
             set.add(num);
         }
-        int longest = 0;
+        int ans = 0;
 
         for(int num: set){
             if(!set.contains(num-1)){  // check previous number does not exit
@@ -17,10 +17,10 @@ class Solution {
                 count ++;
             
             }
-            longest =Math.max(longest ,count);
+            ans = Math.max(ans ,count);
 
             }
         }
-        return longest;
+        return ans;
     }
 }
