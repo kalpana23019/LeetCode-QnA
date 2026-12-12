@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/kalpana23019/LeetCode-QnA/tree/master/0042-trapping-rain-water) |
 | [0049-group-anagrams](https://github.com/kalpana23019/LeetCode-QnA/tree/master/0049-group-anagrams) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/kalpana23019/LeetCode-QnA/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0128-longest-consecutive-sequence](https://github.com/kalpana23019/LeetCode-QnA/tree/master/0128-longest-consecutive-sequence) |
 | [0139-word-break](https://github.com/kalpana23019/LeetCode-QnA/tree/master/0139-word-break) |
 | [0152-maximum-product-subarray](https://github.com/kalpana23019/LeetCode-QnA/tree/master/0152-maximum-product-subarray) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/kalpana23019/LeetCode-QnA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -51,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/kalpana23019/LeetCode-QnA/tree/master/0013-roman-to-integer) |
 | [0049-group-anagrams](https://github.com/kalpana23019/LeetCode-QnA/tree/master/0049-group-anagrams) |
 | [0076-minimum-window-substring](https://github.com/kalpana23019/LeetCode-QnA/tree/master/0076-minimum-window-substring) |
+| [0128-longest-consecutive-sequence](https://github.com/kalpana23019/LeetCode-QnA/tree/master/0128-longest-consecutive-sequence) |
 | [0139-word-break](https://github.com/kalpana23019/LeetCode-QnA/tree/master/0139-word-break) |
 | [0169-majority-element](https://github.com/kalpana23019/LeetCode-QnA/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/kalpana23019/LeetCode-QnA/tree/master/0202-happy-number) |
@@ -347,4 +349,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0100-same-tree](https://github.com/kalpana23019/LeetCode-QnA/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/kalpana23019/LeetCode-QnA/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0226-invert-binary-tree](https://github.com/kalpana23019/LeetCode-QnA/tree/master/0226-invert-binary-tree) |
+## Union-Find
+|  |
+| ------- |
+| [0128-longest-consecutive-sequence](https://github.com/kalpana23019/LeetCode-QnA/tree/master/0128-longest-consecutive-sequence) |
 <!---LeetCode Topics End-->
